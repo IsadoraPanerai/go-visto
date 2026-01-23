@@ -20,17 +20,33 @@
         <span class="logo-text">GoVisto</span>
       </div>
 
+      <!-- MENU MOBILE -->
+      <nav id="navMenu" class="mobile-menu">
+        <button id="closeMenu" class="close-menu">×</button>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#services">Serviços</a></li>
+          <li><a href="#diferencial">Diferenciais</a></li>
+          <li><a href="#testimonials">Depoimentos</a></li>
+          <li><a href="#cta">Contato</a></li>
+        </ul>
+      </nav>
+      <div id="overlay" class="menu-overlay"></div>
+
       <div class="header-actions">
-        <a href="#" class="whatsapp-btn icon green">
+        <a
+          href="https://wa.me/555183200568?text=Olá! Gostaria de assessoria com meu visto!"
+          class="whatsapp-btn icon green"
+        >
           <svg viewBox="0 0 24 24">
             <path
               d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
-    8.5 8.5 0 0 1-7.6 4.7
-    8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7
-    a8.38 8.38 0 0 1-.9-3.8
-    8.5 8.5 0 0 1 4.7-7.6
-    8.38 8.38 0 0 1 3.8-.9h.5
-    a8.48 8.48 0 0 1 8 8v.5z"
+                  8.5 8.5 0 0 1-7.6 4.7
+                  8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7
+                  a8.38 8.38 0 0 1-.9-3.8
+                  8.5 8.5 0 0 1 4.7-7.6
+                  8.38 8.38 0 0 1 3.8-.9h.5
+                  a8.48 8.48 0 0 1 8 8v.5z"
             ></path>
           </svg>
         </a>
@@ -46,118 +62,106 @@
     </header>
 
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="hero">
       <h1>Assessoria Completa para seu Visto Americano</h1>
       <p>Seu visto começa com a decisão certa. Conte com quem entende.</p>
-
-      <a href="#" class="cta">
-        <span class="icon inline dark">
-          <svg viewBox="0 0 24 24">
-            <path
-              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8
-      8.5 8.5 0 0 1-7.6 4.7
-      8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7
-      a8.38 8.38 0 0 1-.9-3.8
-      8.5 8.5 0 0 1 4.7-7.6
-      8.38 8.38 0 0 1 3.8-.9h.5
-      a8.48 8.48 0 0 1 8 8v.5z"
-            ></path>
-          </svg>
-        </span>
-        Iniciar Assessoria Agora
-      </a>
     </section>
 
     <!-- SERVIÇOS -->
-    <section class="section">
+
+    <section class="section" id="services">
       <h2>Nossos Serviços</h2>
 
-      <!-- -->
-      <div class="card service">
-        <div class="icon dark">
-          <svg viewBox="0 0 24 24">
-            <rect x="3" y="7" width="18" height="13" rx="2"></rect>
-            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
-          </svg>
-        </div>
-        <div class="service-content">
-          <h3>Assessoria completa para Visto Americano (B1/B2)</h3>
-          <p>Acompanhamento do início ao fim, sem complicação.</p>
+      <div class="services-wrapper">
+        <div class="services-track" id="servicesTrack">
+          <div class="card service">
+            <div class="icon dark">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="7" width="18" height="13" rx="2"></rect>
+                <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+              </svg>
+            </div>
+            <div class="service-content">
+              <h3>Assessoria completa para Visto Americano (B1/B2)</h3>
+              <p>Acompanhamento do início ao fim, sem complicação.</p>
+            </div>
+          </div>
+
+          <div class="card service">
+            <div class="icon dark">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                ></path>
+                <path d="M14 2v6h6"></path>
+              </svg>
+            </div>
+            <div class="service-content">
+              <h3>Preenchimento do formulário DS-160</h3>
+              <p>Evite erros que podem atrasar ou prejudicar sua aprovação.</p>
+            </div>
+          </div>
+
+          <div class="card service">
+            <div class="icon dark">
+              <svg viewBox="0 0 24 24">
+                <path d="M3 9h18"></path>
+                <path d="M3 15h18"></path>
+                <path d="M7 4v16"></path>
+                <path d="M17 4v16"></path>
+              </svg>
+            </div>
+            <div class="service-content">
+              <h3>Agendamento no CASV e Consulado</h3>
+              <p>Cuidamos de toda a parte burocrática para você.</p>
+            </div>
+          </div>
+
+          <div class="card service">
+            <div class="icon dark">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2v4"></path>
+                <path d="M7 7h10"></path>
+                <path d="M5 12h14"></path>
+                <path d="M7 17h10"></path>
+                <path d="M12 22v-4"></path>
+              </svg>
+            </div>
+            <div class="service-content">
+              <h3>Renovação de visto americano</h3>
+              <p>
+                Verificação de elegibilidade e acompanhamento total do processo.
+              </p>
+            </div>
+          </div>
+
+          <div class="card service">
+            <div class="icon dark">
+              <svg viewBox="0 0 24 24">
+                <rect x="6" y="3" width="12" height="18" rx="2"></rect>
+                <path d="M9 7h6"></path>
+              </svg>
+            </div>
+            <div class="service-content">
+              <h3>Assessoria para Passaporte Brasileiro</h3>
+              <p>Orientação e suporte para emissão ou renovação.</p>
+            </div>
+          </div>
         </div>
       </div>
-
-      <!---->
-      <div class="card service">
-        <div class="icon dark">
-          <svg viewBox="0 0 24 24">
-            <path
-              d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-            ></path>
-            <path d="M14 2v6h6"></path>
-          </svg>
-        </div>
-        <div class="service-content">
-          <h3>Preenchimento do formulário DS-160</h3>
-          <p>Evite erros que podem atrasar ou prejudicar sua aprovação.</p>
-        </div>
-      </div>
-
-      <!-- -->
-      <div class="card service">
-        <div class="icon dark">
-          <svg viewBox="0 0 24 24">
-            <path d="M3 9h18"></path>
-            <path d="M3 15h18"></path>
-            <path d="M7 4v16"></path>
-            <path d="M17 4v16"></path>
-          </svg>
-        </div>
-        <div class="service-content">
-          <h3>Agendamento no CASV e Consulado</h3>
-          <p>Cuidamos de toda a parte burocrática para você.</p>
-        </div>
-      </div>
-
-      <!---->
-      <div class="card service">
-        <div class="icon dark">
-          <svg viewBox="0 0 24 24">
-            <path d="M12 2v4"></path>
-            <path d="M7 7h10"></path>
-            <path d="M5 12h14"></path>
-            <path d="M7 17h10"></path>
-            <path d="M12 22v-4"></path>
-          </svg>
-        </div>
-        <div class="service-content">
-          <h3>Renovação de visto americano</h3>
-          <p>
-            Verificação de elegibilidade e acompanhamento total do processo.
-          </p>
-        </div>
-      </div>
-
-      <!-- -->
-      <div class="card service">
-        <div class="icon dark">
-          <svg viewBox="0 0 24 24">
-            <rect x="6" y="3" width="12" height="18" rx="2"></rect>
-            <path d="M9 7h6"></path>
-          </svg>
-        </div>
-        <div class="service-content">
-          <h3>Assessoria para Passaporte Brasileiro</h3>
-          <p>Orientação e suporte para emissão ou renovação.</p>
-        </div>
+      <div class="testimonial-controls">
+        <button class="arrow" onclick="prevService()">‹</button>
+        <div class="dots dots-services" id="servicesDots"></div>
+        <button class="arrow" onclick="nextService()">›</button>
       </div>
     </section>
 
     <!-- DIFERENCIAIS -->
-    <section class="section">
+    <section class="section" id="diferencial">
       <h2>Por Que Escolher a GoVisto?</h2>
 
-      <div class="card">
-        <div class="icon dark">
+      <div class="card diferencial">
+        <div class="icon-circle red">
           <svg viewBox="0 0 24 24">
             <circle cx="9" cy="7" r="4"></circle>
             <circle cx="17" cy="7" r="4"></circle>
@@ -172,12 +176,13 @@
         </p>
       </div>
 
-      <div class="card">
-        <div class="icon dark">
+      <div class="card diferencial">
+        <div class="icon-circle red">
           <svg viewBox="0 0 24 24">
-            <path
-              d="M21 15a4 4 0 0 1-4 4H7l-4 4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"
-            ></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <circle cx="17" cy="7" r="4"></circle>
+            <path d="M2 21a7 7 0 0 1 14 0"></path>
+            <path d="M10 21a7 7 0 0 1 14 0"></path>
           </svg>
         </div>
 
@@ -186,7 +191,25 @@
       </div>
     </section>
 
-    <section class="section gray">
+    <!-- CALL TO ACTION -->
+    <section class="cta-section" id="cta">
+      <div class="cta-card">
+        <h2>Pronto para começar?</h2>
+        <p class="cta-subtext">
+          Entre em contato agora e receba orientação completa para seu visto
+          americano.
+        </p>
+        <a
+          href="https://wa.me/555183200568?text=Olá! Gostaria de assessoria com meu visto!"
+          class="cta btn-contact"
+        >
+          Falar no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!--DEPOIMENTOS-->
+    <section class="section gray" id="testimonials">
       <h2>Depoimentos de Nossos Clientes</h2>
 
       <div class="testimonial-wrapper">
@@ -228,5 +251,61 @@
     </section>
 
     <script src="script.js"></script>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-columns">
+        <div class="footer-links">
+          <h4>Contato</h4>
+
+          <a
+            href="https://wa.me/555183200568?text=Olá! Gostaria de assessoria com meu visto!"
+            target="_blank"
+            rel="noopener"
+            class="footer-contact"
+          >
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 15a4 4 0 0 1-4 4H7l-4 4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"
+              ></path>
+            </svg>
+            WhatsApp
+          </a>
+
+          <a href="mailto:contato@govisto.com" class="footer-contact">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="M22 6l-10 7L2 6"></path>
+            </svg>
+            contato@govisto.com
+          </a>
+
+          <a
+            href="https://www.instagram.com/govistoo/"
+            target="_blank"
+            rel="noopener"
+            class="footer-contact"
+          >
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="18" cy="6" r="1"></circle>
+            </svg>
+            @govisto
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 GoVisto. Todos os direitos reservados.</p>
+      </div>
+
+      <div class="footer-legal">
+        <p>
+          Aviso legal: A assessoria não garante aprovação do visto americano.
+          Nossos serviços viam orientar e preparar você para o processo de
+          solicitação. A decisão final permanece com as autoridades competentes.
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
