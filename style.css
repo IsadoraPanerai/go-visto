@@ -163,9 +163,9 @@ a:hover {
     linear-gradient(
       to bottom,
       rgba(15, 23, 42, 0.55) 0%,
-      rgba(15, 23, 42, 0.65) 80%,
-      rgba(253, 248, 246, 0.9) 90%,
-      #fdf8f6 96%
+      rgba(15, 23, 42, 0.7) 85%,
+      rgba(253, 248, 246, 0.9) 93%,
+      #fdf8f6 98%
     ),
     url("assets/images/hero-bg.png") center / cover no-repeat;
 
