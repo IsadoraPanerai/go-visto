@@ -20,21 +20,13 @@ html {
 }
 
 body {
-  font-family:
-    "Plus Jakarta Sans",
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
-  color: #0f172a;
-  line-height: 1.65;
-  color: #0f172a;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--dark);
   line-height: 1.65;
 
   background: radial-gradient(
     circle at top,
-    rgba(31, 42, 68, 0.1),
-    rgba(242, 241, 238, 1) 65%
+    #fdf8f6 80%
   );
 }
 
@@ -48,21 +40,6 @@ h3 {
   color: var(--blue);
   text-align: center;
   margin-bottom: 32px;
-}
-body {
-  font-family:
-    "Plus Jakarta Sans",
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    sans-serif;
-
-  background:
-    radial-gradient(
-      circle at top,
-      rgba(31, 42, 68, 0.10),
-      rgba(242, 241, 238, 1) 65%
-    );
 }
 
 a {
@@ -162,24 +139,21 @@ a:hover {
 
 .hero-bg {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -140px; 
   inset: 0;
-  background: 
+  background:
     linear-gradient(
       to bottom,
       rgba(15, 23, 42, 0.55) 0%,
       rgba(15, 23, 42, 0.65) 70%,
-      rgba(242, 241, 238, 0.9) 90%,
-      rgba(242, 241, 238, 1) 100%
+      rgba(253, 248, 246, 0.9) 88%,
+      #fdf8f6 100%
     ),
     url("assets/images/hero-bg.png") center / cover no-repeat;
 
-  filter: blur(2px) saturate(0.95);
-  transform: scale(1.0);
+  filter: saturate(0.95);
   z-index: 0;
 }
+
 
 .hero p {
   font-family:
@@ -313,6 +287,9 @@ a:hover {
 /* SEÇÕES */
 .section {
   padding: 80px 20px;
+  background: transparent;
+  position: relative;
+  z-index: 1;
 }
 
 .section h2 {
@@ -767,6 +744,31 @@ a:hover {
   font-weight: 600; /* negrito elegante, não pesado */
   color: #ffffff;
 }
+
+.about-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.about-title .inline-logo,
+.about-title .logo-go,
+.about-title .logo-visto {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.about-title .logo-go {
+  color: var(--blue);
+}
+
+.about-title .logo-visto {
+  color: var(--red);
+}
+
+
 
 
 /* RESPONSIVO - OCULTAR NAV PADRÃO */
