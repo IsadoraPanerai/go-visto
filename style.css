@@ -410,10 +410,16 @@ a:hover {
 
 .service .service-content h3 {
   letter-spacing: -0.01em;
+  margin-bottom: 6px;
+  text-align: left;
+  padding-top: 2px;
 }
 
 .service .service-content p {
   opacity: 0.9;
+  margin-top: 0;
+  line-height: 1.55;
+  padding-top: 2px;
 }
 
 
