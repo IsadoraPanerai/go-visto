@@ -65,7 +65,7 @@ a:hover {
 }
 
 .logo-text {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 20px;
   letter-spacing: -0.5px;
 }
@@ -130,7 +130,7 @@ a:hover {
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
-  font-weight: 800; /* ainda mais grosso */
+  font-weight: 700; /* ainda mais grosso */
   font-size: clamp(2.5rem, 5vw, 3.2rem);
   line-height: 1.15;
   color: #f8fafc;
@@ -162,7 +162,7 @@ a:hover {
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
-    font-weight: 400;
+    font-weight: 300;
   font-size: 1.05rem;
   line-height: 1.6;
  color: rgba(255, 255, 255, 0.95);
@@ -338,7 +338,7 @@ a:hover {
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
-    font-weight: 400;
+    font-weight: 300;
   font-size: 1.05rem;
   line-height: 1.6;
   color: var(--muted);
@@ -474,7 +474,7 @@ a:hover {
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
-    font-weight: 400;
+    font-weight: 300;
   font-size: 1.05rem;
   line-height: 1.6;
   color: var(--muted);
@@ -489,7 +489,7 @@ a:hover {
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
-    font-weight: 400;
+    font-weight: 300;
   font-size: 1.05rem;
   line-height: 1.6;
   color: var(--muted);
@@ -558,7 +558,7 @@ a:hover {
 
 .footer-logo {
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 700;
   display: block;
   margin-bottom: 12px;
 }
